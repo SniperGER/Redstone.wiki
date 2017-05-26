@@ -1,5 +1,5 @@
 [Home][home]  
-[Components][components]  
+[Components][components]
 * Start Screen
 * Lock Screen
 * Notifications
